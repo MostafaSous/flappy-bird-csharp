@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flappy Bird", "Flappy Bird\Flappy Bird.csproj", "{80D237E4-5832-4C84-9E8A-B5E4A35EFFC9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{3FDD9012-6010-43E1-96B3-ED61BC82540B}"
+	ProjectSection(SolutionItems) = preProject
+		..\Fluppy_Bird_Windows_Form(.netFramework)\HardGame.cs = ..\Fluppy_Bird_Windows_Form(.netFramework)\HardGame.cs
+		..\Fluppy_Bird_Windows_Form(.netFramework)\HardGame.Designer.cs = ..\Fluppy_Bird_Windows_Form(.netFramework)\HardGame.Designer.cs
+		..\Fluppy_Bird_Windows_Form(.netFramework)\HardGame.resx = ..\Fluppy_Bird_Windows_Form(.netFramework)\HardGame.resx
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{80D237E4-5832-4C84-9E8A-B5E4A35EFFC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80D237E4-5832-4C84-9E8A-B5E4A35EFFC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80D237E4-5832-4C84-9E8A-B5E4A35EFFC9}.Debug|x86.ActiveCfg = Debug|x86
+		{80D237E4-5832-4C84-9E8A-B5E4A35EFFC9}.Debug|x86.Build.0 = Debug|x86
+		{80D237E4-5832-4C84-9E8A-B5E4A35EFFC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80D237E4-5832-4C84-9E8A-B5E4A35EFFC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80D237E4-5832-4C84-9E8A-B5E4A35EFFC9}.Release|x86.ActiveCfg = Release|x86
+		{80D237E4-5832-4C84-9E8A-B5E4A35EFFC9}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0EC42847-34AC-4365-9F28-6B5BE5FD9752}
+	EndGlobalSection
+EndGlobal
